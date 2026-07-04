@@ -10,6 +10,12 @@
 
 **Una solución segura, moderna y responsiva para la gestión de activos financieros digitales**
 
+🚀 **[Despliegue en Vivo (GitHub Pages)](https://rondons-26.github.io/abp-m2-proyecto/)**
+
+🔐 **Credenciales de acceso rápido:** `user@wallet.com` | `1234`
+
+<br>
+
 [Características](#-características-principales) • [Estructura](#-estructura-del-proyecto) • [Instalación](#-instrucciones-de-uso-local) • [Git Workflow](#-flujo-de-git-y-ramas)
 
 </div>
@@ -163,7 +169,7 @@ develop (rama de integración)
 
 1. **Clonar el repositorio**
    ```bash
-   git clone https://github.com/tu-usuario/abp-m2.git
+   git clone https://github.com/rondons-26/abp-m2-proyecto.git
    cd abp-m2
    ```
 
